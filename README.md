@@ -26,7 +26,7 @@ scenes/<场景 UID>/
   <场景 UID>.cpp
 ```
 
-每个场景目录必须且只能包含一个 JS 和一个 C++ 文件；场景元数据写在 JS 的 `CYBERPRISM_SCENE_PACKAGE` 标记块中，不需要 `manifest.json`。
+每个场景目录必须且只能包含一个 JS 和一个 C++ 文件；场景元数据写在 JS 的 `CYBERPRISM_SCENE_PACKAGE` 标记块中。
 
 ### 2. 在 scenes.json 中登记
 
@@ -36,7 +36,7 @@ Fork 本仓库，在 `scenes.json` 数组中追加一条记录：
 {
   "author": "你的昵称",
   "show_name": "列表展示名称，建议使用场景名称",
-  "category": "场景分类/子分类",
+  "category": "场景分类1/分类2",
   "github_repo_url": "https://github.com/你的用户名/你的场景仓库.git",
   "type": "scene"
 }
@@ -77,10 +77,6 @@ Fork 本仓库，在 `scenes.json` 数组中追加一条记录：
 直接在自己的场景仓库中提交新的 `.CPS` 文件或修改场景内容即可。CyberPrism 客户端会记录导入时的 commit id，用户下次刷新共创场景库时如果发现仓库有更新，会显示「更新」按钮，点击后重新导入。
 
 如果只是修改 `scenes.json` 中的展示名称、分类或作者，不需要更新场景仓库本身。
-
-## 使用镜像地址
-
-CyberPrism 客户端支持设置 Git 镜像前缀，执行克隆或更新时会自动把镜像地址追加到仓库地址前面。镜像地址由客户端用户自行填写，不需要在本仓库配置。
 
 ## 许可
 
